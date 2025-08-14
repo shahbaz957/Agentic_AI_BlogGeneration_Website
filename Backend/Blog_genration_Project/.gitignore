@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+this is the project that i built as blog generation website in which the frontend is made using React and Tailwind while at the backend I used Appwrite and for blog generation i used agentic AI workflow using langGraph and exposed its api using uvicorn and Fastapi
